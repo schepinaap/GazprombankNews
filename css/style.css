@@ -1,0 +1,14 @@
+/* Global */
+/* ------------------------------------ */
+@import './global/reboot.css';
+@import './global/fonts.css';
+@import './global/visually-hidden.css';
+@import './global/container.css';
+
+/* Blocks */
+/* ------------------------------------ */
+@import './blocks/header.css';
+@import './blocks/content.css';
+@import './blocks/sidebar.css';
+@import './blocks/cards.css';
+@import './blocks/info-card.css';

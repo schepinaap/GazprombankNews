@@ -1,0 +1,14 @@
+.cards {
+    width: 712px;
+    margin-bottom: 40px;
+}
+
+.cards-list {
+    display: grid;
+    grid-template-columns: 340px 340px;
+    gap: 40px 32px;
+}
+
+.cards-list__item--wide {
+    grid-column: span 2;
+}

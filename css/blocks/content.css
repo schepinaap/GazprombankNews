@@ -1,0 +1,5 @@
+.content {
+    display: flex;
+    justify-content: space-between;
+    color: #1E222E;
+}
